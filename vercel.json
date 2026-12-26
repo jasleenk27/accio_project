@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/bridge.js": { "maxDuration": 60 }
+  },
+  "rewrites": [
+    { "source": "/health", "destination": "/api/bridge?__route=health" },
+    { "source": "/mcp", "destination": "/api/bridge?__route=mcp" },
+    { "source": "/api/:__route*", "destination": "/api/bridge?__route=:__route" }
+  ]
+}

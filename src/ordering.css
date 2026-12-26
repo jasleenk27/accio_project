@@ -1,0 +1,640 @@
+.k-sheet {
+  background: linear-gradient(145deg, #302017, #17110e 57%);
+  color: var(--white);
+  margin: auto;
+  border: 1px solid #f0c6a038;
+  border-radius: 24px;
+  max-height: min(85dvh, 800px);
+  height: fit-content;
+  width: min(91vw, 480px);
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 20px 90px #100807c2;
+  scrollbar-width: thin;
+  animation: trayIn 0.26s ease-out both;
+  font:
+    400 15px/1.45 "DM Sans",
+    sans-serif;
+}
+@keyframes trayIn {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+.k-sheet::backdrop {
+  background: #060302a6;
+  backdrop-filter: blur(6px);
+}
+html:has(.k-sheet[open]) {
+  overflow: hidden;
+}
+.k-sheet > div {
+  padding: 0 23px 22px;
+}
+.k-sheet header,
+.k-item-actions,
+.k-line,
+.k-actions,
+.k-info,
+.k-timeline li,
+.k-menu button,
+.k-track-info summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.k-sheet header {
+  padding: 12px 0 9px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+  position: sticky;
+  top: 0;
+  background: #251913;
+  z-index: 2;
+}
+.k-sheet header h2 {
+  font:
+    700 1.46em/1.2 "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.05em;
+}
+.k-sheet h3 {
+  font-weight: 700;
+  margin: 14px 0 4px;
+}
+.k-sheet p,
+.k-timeline p {
+  font-size: 0.92em;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.k-sheet .flow-primary {
+  margin-top: 16px;
+}
+.k-sheet .flow-total {
+  margin-top: 13px;
+}
+.k-sheet .flow-check {
+  margin: 13px 0 0;
+}
+.k-sheet .flow-check input {
+  margin-left: 2px;
+}
+.k-sheet .flow-food-row {
+  padding: 0.68em 0;
+}
+.k-drawer {
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 22px 22px 0 0;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.k-drawer .flow-text {
+  width: 100%;
+  margin-top: 6px;
+}
+.k-memory {
+  margin-top: 13px;
+  border-top: 1px solid var(--line);
+}
+.k-memory .flow-check {
+  margin: 4px 0;
+}
+.k-memory p {
+  line-height: 1.45;
+  font-size: 0.85em;
+}
+.k-memory [role="status"] {
+  color: var(--peach);
+  padding-top: 6px;
+}
+.k-menu button {
+  width: 100%;
+  padding: 11px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+}
+.k-menu b,
+.k-menu svg {
+  color: var(--peach);
+  font-size: 0.9em;
+}
+.k-history {
+  padding: 0.85em 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.k-history p {
+  margin-top: 5px;
+}
+.k-notice {
+  padding: 10px 12px;
+  border-radius: 13px;
+  background: #59322082;
+  color: #ffc49c;
+  font-size: 0.92em;
+  margin: 0.5em 0;
+}
+.k-tool {
+  width: 40px;
+  color: #efceb3;
+  font-size: 1em;
+}
+.k-tool svg,
+.k-voice svg {
+  width: 20px;
+}
+.k-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0;
+}
+.frame .k-chips button {
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #ffc79941;
+  color: #f7d3bb;
+  background: #ffffff04;
+  font-size: 0.86em;
+  min-height: 39px;
+  line-height: 1.2;
+  text-align: left;
+}
+.frame .k-chips button[aria-pressed="true"] {
+  background: #492619;
+  color: #ffaf7d;
+  border-color: #ff8d50;
+}
+.flow-auth .flow-field input,
+.flow-auth .flow-field select {
+  min-height: clamp(42px, 5.15dvh, 58px);
+}
+.flow-body .flow-auth {
+  gap: clamp(9px, 1.6dvh, 18px);
+}
+.k-foot {
+  color: var(--muted);
+  font-size: 0.83em;
+  margin: 0.5em 0 0.77em;
+}
+.k-skeleton {
+  border-radius: 16px;
+  height: 110px;
+  margin-bottom: 10px;
+}
+.k-order {
+  width: 100%;
+  font-size: 0.89em;
+  border-radius: 14px;
+  color: #ffbf97;
+  background: #ff823014;
+  margin: 0 0 0.6em;
+}
+.k-item {
+  border-top: 1px solid var(--line);
+}
+.k-item .flow-food-row {
+  border: 0;
+  padding: 0.6em 0 0.18em;
+}
+.k-item-actions {
+  font-size: 0.83em;
+  color: #dbbea9;
+  justify-content: flex-start;
+}
+.k-item-actions span {
+  margin-right: auto;
+}
+.k-item-actions .flow-text,
+.k-item-actions .flow-secondary {
+  min-height: 38px;
+  font-size: 1em;
+}
+.k-test {
+  margin: 0.12em auto 0;
+}
+.k-bill {
+  margin: 0.76em 0;
+  padding: 0.55em 0 0.65em;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9em;
+  color: #d7c5b7;
+  line-height: 1.5;
+}
+.k-bill b {
+  color: var(--white);
+  font-size: 1.06em;
+}
+.k-bill p:last-child {
+  font-size: 0.9em;
+  color: #ffc499;
+}
+
+/* Changing ordering mode only affects interactive surfaces. Artwork stays in the kitchen. */
+[data-tw-theme="day"] .in-service :is(.flow-panel, .k-sheet) {
+  --white: #261d18;
+  --line: #5e352535;
+  --muted: #5b4a41;
+  --peach: #9c370d;
+  background: #fff6eb;
+  color: #241a15;
+  color-scheme: light;
+  border-color: #ffe9d4;
+  scrollbar-color: #af9079 #ffead9;
+}
+[data-tw-theme="day"] .in-service .k-sheet header {
+  background: #fff6eb;
+}
+[data-tw-theme="day"]
+  .in-service
+  :is(
+    .k-result,
+    .flow-address,
+    .flow-extra,
+    .k-bill,
+    .flow-composer,
+    .flow-field > span,
+    .k-chips button,
+    .flow-qty,
+    .k-notice,
+    .flow-add,
+    .k-order,
+    .flow-demo,
+    .flow-field select option,
+    .k-timeline li > span
+  ) {
+  color: #592609;
+  background: #ffead6;
+  border-color: #cfad92;
+}
+[data-tw-theme="day"]
+  .in-service
+  :is(
+    .k-item-actions,
+    .flow-milestones,
+    .k-info,
+    .k-bill p,
+    .k-foot,
+    .flow-reply,
+    .flow-check,
+    .flow-detail,
+    .flow-field input,
+    .flow-field select,
+    .flow-composer input
+  ) {
+  color: #483023;
+}
+[data-tw-theme="day"]
+  .in-service
+  :is(
+    .k-tool,
+    .k-limits,
+    .k-full,
+    .flow-voice,
+    .flow-composer .k-voice,
+    .k-menu b,
+    .flow-warning,
+    .flow-heading svg,
+    .k-limits svg,
+    .flow-food-name strong,
+    .flow-total strong,
+    .flow-extra small,
+    .flow-field svg,
+    .flow-field small,
+    .flow-address svg,
+    .flow-milestones .lit,
+    .flow-secondary
+  ) {
+  color: #993408;
+}
+[data-tw-theme="day"] .in-service :is(.flow-composer input, .flow-field input)::placeholder {
+  color: #785a46;
+}
+[data-tw-theme="day"] .in-service .flow-panel .flow-scroll {
+  scrollbar-color: #b7815a transparent;
+}
+[data-tw-theme="day"] .in-service .k-chips button[aria-pressed="true"] {
+  background: #8f3209;
+  color: white;
+}
+[data-tw-theme="day"] .in-service .k-bars i:not(.hot) {
+  background: #b6a596;
+}
+[data-tw-theme="day"] .in-service .flow-text:hover {
+  color: #733000;
+}
+[data-tw-theme="day"] .in-service .flow-qty button:hover {
+  color: #421800;
+}
+.frame .flow-primary:disabled {
+  opacity: 1;
+  background: #573829;
+  color: #eed0bc;
+}
+[data-tw-theme="day"] .in-service .flow-primary:disabled {
+  background: #edd5bf;
+  color: #6a422e;
+}
+.k-chat .flow-dialogue .k-chips {
+  flex-wrap: nowrap;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #956141 transparent;
+}
+.k-chat .flow-dialogue .k-chips button {
+  white-space: nowrap;
+  flex: none;
+}
+.k-chat .flow-dialogue .k-chips:has(button:nth-child(2):last-child) {
+  flex-wrap: wrap;
+}
+.k-chat .flow-dialogue .k-chips:has(button:nth-child(2):last-child) button {
+  white-space: normal;
+  flex: auto;
+}
+.k-sheet .flow-check input:focus-visible,
+.flow-panel :focus-visible {
+  outline-offset: 1px;
+}
+.k-chat .flow-reply > span:first-child {
+  animation: gentle-genie 3.8s ease-in-out infinite;
+}
+@keyframes gentle-genie {
+  0%,
+  67%,
+  100% {
+    rotate: 0deg;
+  }
+  74% {
+    rotate: -12deg;
+  }
+  85% {
+    rotate: 8deg;
+  }
+}
+@media (max-width: 520px) {
+  .k-chat .flow-dialogue .k-chips {
+    scrollbar-width: none;
+  }
+  .k-chat .flow-composer button {
+    width: 44px;
+  }
+  .flow-chat .flow-heading .k-tool {
+    width: 40px;
+  }
+  .frame .k-chips button {
+    min-height: 42px;
+  }
+  .k-chat .k-why {
+    min-height: 38px;
+  }
+  .k-chat .k-result .flow-qty button {
+    width: 38px;
+  }
+}
+@media (max-height: 710px) and (orientation: landscape) {
+  .flow-track .night-road svg {
+    max-height: 14svh;
+  }
+  .flow-body .flow-auth {
+    gap: 7px;
+  }
+  .flow-body .flow-review .k-bill {
+    margin: 0.45em 0;
+    padding: 0.4em 0;
+  }
+  .flow-body .flow-review .flow-detail {
+    padding: 0.3em 0;
+  }
+}
+
+.nk-profile summary {
+  color: var(--peach);
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nk-profile summary::after {
+  content: "+";
+  font-size: 1.4em;
+}
+.nk-profile[open] summary::after {
+  content: "−";
+}
+.nk-profile .flow-field {
+  display: block;
+  margin-bottom: 0.85em;
+}
+.k-sheet button,
+.frame .k-tool,
+.frame .k-chips button {
+  min-height: 44px;
+}
+.flow-chat .chat-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.flow-chat .flow-composer button.k-voice {
+  background: transparent;
+  color: var(--peach);
+  margin-left: -4px;
+  min-width: 44px;
+  min-height: 44px;
+}
+.flow-chat .flow-composer button[type="submit"] {
+  order: 3;
+}
+.flow-chat .flow-composer {
+  gap: 2px;
+}
+.flow-chat .flow-tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.flow-chat .flow-tags > span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+.flow-chat .flow-tags button {
+  white-space: nowrap;
+  flex: none;
+}
+.frame .flow-chat .flow-tags button {
+  min-height: 40px;
+  min-width: 42px;
+}
+.frame .chat-title .nk-dish {
+  min-height: 0;
+  display: inline;
+  text-align: left;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+.nk-dish span {
+  color: var(--peach);
+}
+.frame .nk-why {
+  margin-left: auto;
+  font-size: 1em;
+  min-height: 0;
+  color: var(--peach);
+  font-weight: 700;
+}
+.frame .flow-panel :is(.flow-add, .flow-qty button, .chat-pager button, .chat-activity) {
+  min-height: 44px;
+}
+.frame .flow-panel :is(.chat-pager button, .flow-qty button) {
+  min-width: 44px;
+}
+.k-menu button:hover,
+.k-tool:hover,
+.nk-dish:hover {
+  color: var(--warm);
+}
+.k-sheet .flow-food-row {
+  min-width: 0;
+}
+.k-sheet .k-menu button {
+  display: flex;
+}
+.k-sheet .k-item-actions button {
+  width: auto;
+  margin: 0;
+  min-height: 44px;
+}
+.k-sheet .k-item-actions {
+  gap: 12px;
+}
+.k-sheet .k-item-actions span {
+  flex: 1;
+}
+.k-sheet .flow-primary {
+  width: 100%;
+}
+.k-item-actions .flow-text,
+.k-item-actions .flow-secondary {
+  flex: none;
+}
+.k-notice .flow-text {
+  margin-left: 0.5em;
+}
+.frame .k-drawer {
+  animation: cartUp 0.27s ease-out both;
+}
+@keyframes cartUp {
+  from {
+    transform: translateY(42px);
+    opacity: 0.5;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.step-2 :is(.for-dosa, .for-burger, .for-pizza) .flow-large {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: none;
+  filter: drop-shadow(0 19px 19px #0008);
+}
+.step-2 .for-dosa .flow-large {
+  transform: rotate(11deg);
+}
+[data-tw-theme="day"]
+  .in-service
+  :is(
+    .chat-title span,
+    .chat-ingredients p,
+    .chat-heat,
+    .chat-pager,
+    .flow-reply,
+    .chat-activity,
+    .flow-tags,
+    .flow-earlier,
+    .k-order
+  ) {
+  color: #6f3821;
+}
+[data-tw-theme="day"]
+  .in-service
+  :is(.chat-dish, .flow-user-bubble, .chat-pager button, .k-menu button:hover) {
+  background: #ffead9;
+  color: #332318;
+  border-color: #d7aa91;
+}
+[data-tw-theme="day"] .in-service .flow-field option {
+  background: #fff6eb;
+}
+[data-tw-theme="day"] .in-service .k-sheet {
+  --white: #321c12;
+  --muted: #554331;
+  --peach: #8a3512;
+}
+@media (max-width: 480px) {
+  .frame .k-sheet > div {
+    padding-inline: 18px;
+  }
+  .frame .flow-chat .chat-links {
+    gap: 0;
+  }
+  .frame .flow-chat .flow-heading h2 {
+    font-size: 1.35em;
+  }
+  .flow-body .flow-chat {
+    gap: 6px;
+  }
+  .flow-chat .flow-heading {
+    padding-bottom: 3px;
+  }
+  .flow-body .flow-chat .flow-tags {
+    margin-block: -4px;
+  }
+  .frame .flow-chat .flow-heading .k-tool {
+    width: 42px;
+  }
+  .flow-chat .flow-composer input {
+    font-size: 16px;
+  }
+  .frame .flow-panel .chat-pager {
+    gap: 1px;
+  }
+  .frame .flow-panel .k-item-actions {
+    gap: 8px;
+  }
+}
+@media (max-width: 370px) {
+  .flow-chat .flow-heading > div:first-child > svg {
+    display: none;
+  }
+  .flow-chat .flow-tags {
+    font-size: 12px;
+  }
+  .frame .chat-activity {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .k-sheet,
+  .k-drawer {
+    animation: none !important;
+  }
+}

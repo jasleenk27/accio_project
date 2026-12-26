@@ -1,0 +1,565 @@
+.mk {
+  --mk-ink: #fff4e6;
+  --mk-faint: #cabaae;
+  --mk-border: #513b2f;
+  --mk-glow: #ff854e;
+  color: var(--mk-ink);
+  color-scheme: dark;
+  font:
+    400 16px/1.45 "DM Sans",
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.mk.mk-loading {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+}
+.mk.mk-full {
+  background: radial-gradient(ellipse 80% 460px at 10% 0%, #351c10, transparent), #110e0c;
+  min-height: 100svh;
+  padding-bottom: 110px;
+}
+.mk header {
+  border-bottom: 1px solid var(--mk-border);
+  padding: 18px 0 10px;
+}
+.mk-shell {
+  width: min(1170px, 92%);
+  margin: 0 auto;
+}
+.mk .mk-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(285px, 28%, 360px);
+  gap: 26px;
+  align-items: start;
+  padding-top: 28px;
+}
+.mk .mk-narrow {
+  max-width: 610px;
+  grid-template-columns: 1fr;
+}
+.mk nav,
+.mk-row,
+.mk-wrap,
+.mk-fields,
+.mk-compose {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.mk .mk-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.mk .mk-row > * {
+  min-width: 0;
+}
+.mk .mk-wrap {
+  flex-wrap: wrap;
+}
+.mk nav {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding: 14px 0 4px;
+}
+.mk .mk-stack,
+.mk .mk-form,
+.mk .mk-ticket,
+.mk .mk-line {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.mk .mk-stack > * {
+  flex-shrink: 0;
+}
+.mk aside,
+.mk-ticket {
+  border: 1px solid var(--mk-border);
+  background: #211a16;
+  border-radius: 22px;
+  padding: 20px;
+}
+.mk aside {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+}
+.mk .mk-ticket,
+.mk .mk-line {
+  gap: 8px;
+}
+.mk .mk-line {
+  padding: 9px 0 13px;
+  border-bottom: 1px solid var(--mk-border);
+}
+.mk button,
+.mk select,
+.mk input:not([type="checkbox"]) {
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--mk-border);
+  border-radius: 13px;
+  min-height: 42px;
+  padding: 8px 13px;
+  line-height: 1.23;
+  color: var(--mk-ink);
+  background: #211913;
+  max-width: 100%;
+  min-width: 0;
+}
+.mk button {
+  font-weight: 700;
+  font-size: 0.92em;
+  transition:
+    background 0.16s,
+    border-color 0.16s;
+}
+.mk button:enabled:hover,
+.mk button[aria-current] {
+  border-color: var(--mk-glow);
+  background: #3a2419;
+}
+.mk button[disabled] {
+  opacity: 0.53;
+  cursor: not-allowed;
+}
+.mk button.mk-logo {
+  background: none;
+  border: none;
+  padding: 0;
+  font: 700 1.65rem/1 "Space Grotesk";
+  letter-spacing: -0.055em;
+  color: #fff;
+}
+.mk .mk-logo span,
+.mk strong,
+.mk .mk-trace,
+.mk .mk-tags {
+  color: #ffab73;
+}
+.mk nav button {
+  flex-shrink: 0;
+  border-radius: 22px;
+}
+.mk .mk-primary,
+.mk button.mk-add,
+.mk .mk-compose button,
+.mk .mk-dock {
+  background: var(--mk-glow);
+  color: #23120a;
+  border-color: transparent;
+}
+.mk .mk-primary:enabled:hover,
+.mk button.mk-add:enabled:hover,
+.mk .mk-compose button:enabled:hover,
+.mk .mk-dock:enabled:hover {
+  background: #ffa475;
+}
+.mk h2 {
+  font: 700 clamp(1.4rem, 2.2vw, 2rem)/1.15 "Space Grotesk";
+  letter-spacing: -0.035em;
+}
+.mk h3 {
+  font: 700 1.1em/1.3 "Space Grotesk";
+}
+.mk small,
+.mk .mk-caption,
+.mk .mk-tags,
+.mk .mk-trace {
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+.mk small,
+.mk .mk-caption {
+  color: var(--mk-faint);
+}
+.mk .mk-error,
+.mk .mk-notice,
+.mk .mk-warning,
+.mk .mk-user,
+.mk .mk-old {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #39261a;
+}
+.mk .mk-user {
+  margin-left: 8%;
+  color: #ffdbc2;
+}
+.mk .mk-warning {
+  color: #ffcd89;
+}
+.mk .mk-error {
+  color: #ffd0c6;
+  background: #47211e;
+}
+.mk .mk-notice {
+  color: #ccf1dc;
+  background: #163529;
+}
+.mk .mk-fields {
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.mk .mk-fields > * {
+  flex: 1;
+  min-width: min(130px, 100%);
+}
+.mk .mk-form label:not(.mk-opt) {
+  display: grid;
+  gap: 5px;
+  color: var(--mk-faint);
+}
+.mk input[type="checkbox"] {
+  accent-color: var(--mk-glow);
+  width: 17px;
+  height: 17px;
+}
+.mk .mk-opt {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  padding: 6px 0;
+  text-transform: capitalize;
+}
+.mk .mk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(295px, 100%), 1fr));
+  gap: 12px;
+}
+.mk button.mk-restaurant,
+.mk .mk-dish {
+  display: flex;
+  padding: 16px;
+  align-items: center;
+  gap: 14px;
+  justify-content: flex-start;
+  border-radius: 17px;
+  text-align: left;
+  min-width: 0;
+}
+.mk .mk-restaurant span {
+  display: grid;
+  gap: 6px;
+}
+.mk .mk-restaurant b {
+  font: 700 1.16em "Space Grotesk";
+}
+.mk .mk-restaurant img {
+  width: 72px;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.mk .mk-dish {
+  flex-direction: column;
+  align-items: stretch;
+  background: linear-gradient(135deg, #291e18, #1d1713);
+  border: 1px solid var(--mk-border);
+  gap: 6px;
+}
+.mk .mk-dish-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.mk .mk-dish-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 6px;
+}
+.mk .mk-dish-photo {
+  flex: none;
+  width: clamp(78px, 32%, 140px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 13px;
+  background-color: #38271e;
+  box-shadow: 0 2px 8px #0003;
+}
+.mk .mk-dish .mk-row {
+  margin-top: auto;
+  padding-top: 6px;
+}
+.mk .mk-dish button {
+  min-height: 36px;
+}
+.mk .mk-compose {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  border: 0;
+  background: none;
+  padding: 0;
+  gap: 7px;
+}
+.mk .mk-compose input {
+  flex: 1;
+  width: 0;
+  min-height: 46px;
+  font-size: 16px;
+}
+.mk .mk-compose button {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  font-size: 23px;
+  border-radius: 15px;
+}
+.mk.mk-mini {
+  min-height: 0;
+  max-height: 97%;
+  font-size: clamp(14px, 1.05vw, 18px);
+  padding: clamp(13px, 2.1vh, 23px);
+}
+.mk.mk-mini .mk-stack {
+  gap: 10px;
+  overscroll-behavior: contain;
+  padding: 3px;
+}
+.mk.mk-mini .mk-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mk.mk-mini button,
+.mk.mk-mini select {
+  min-height: 36px;
+  padding: 7px 11px;
+}
+.mk.mk-mini h2 {
+  font-size: 1.36em;
+}
+.mk .mk-dock {
+  display: none;
+}
+@media (max-width: 830px) {
+  .mk .mk-main {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 18px;
+  }
+  .mk aside {
+    display: none;
+  }
+  .mk .mk-dock {
+    display: flex;
+    position: fixed;
+    bottom: 18px;
+    left: 4%;
+    width: 92%;
+    border-radius: 20px;
+    min-height: 50px;
+    box-shadow: 0 6px 26px #0009;
+  }
+  .mk .mk-row {
+    gap: 6px;
+  }
+  .mk .mk-shell {
+    width: 92%;
+  }
+  .mk nav {
+    gap: 5px;
+  }
+  .mk nav button {
+    padding: 7px 10px;
+  }
+  .mk header {
+    padding-top: 9px;
+  }
+}
+@media (max-width: 500px) {
+  .mk.mk-mini {
+    margin: 0;
+    width: 100%;
+  }
+  .mk button.mk-logo {
+    font-size: 1.45rem;
+  }
+  .mk .mk-fields {
+    gap: 6px;
+  }
+  .mk .mk-mini .mk-stack {
+    gap: 8px;
+  }
+}
+
+.mk button.mk-browse {
+  font-size: 1em;
+  justify-content: space-between;
+  min-height: 47px;
+  color: #ffb57c;
+}
+@media (max-width: 460px) {
+  .mk nav {
+    flex-wrap: wrap;
+  }
+  .mk nav button {
+    flex: 1 1 auto;
+    font-size: 12px;
+    padding: 6px;
+    min-height: 36px;
+    white-space: nowrap;
+  }
+  .mk.mk-mini .mk-stack {
+    gap: 8px;
+  }
+}
+.mk .mk-engine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffc9a0;
+}
+.mk .mk-engine:before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mk-glow);
+}
+.mk .mk-account-card {
+  background: linear-gradient(140deg, #2a1c15, #1c1612 80%);
+  border: 1px solid var(--mk-border);
+  border-radius: 24px;
+  padding: clamp(18px, 4vw, 34px);
+}
+.mk .mk-account .mk-link {
+  background: none;
+  color: #ffb784;
+  border: none;
+  padding-inline: 0;
+}
+.mk .mk-account .mk-form label.mk-reveal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+}
+.mk .mk-account input:not([type="checkbox"]) {
+  width: 100%;
+  min-height: 48px;
+}
+.mk .mk-account input[type="checkbox"] {
+  accent-color: var(--mk-glow);
+  height: 18px;
+  width: 18px;
+}
+.mk .mk-account summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.mk .mk-account details[open] summary {
+  margin-bottom: 14px;
+}
+.mk .mk-account-link {
+  color: #ffb784;
+}
+@media (max-width: 480px) {
+  .mk .mk-actions {
+    gap: 4px;
+  }
+  .mk .mk-actions :is(button, select) {
+    padding: 7px;
+    font-size: 13px;
+  }
+  .mk .mk-actions select {
+    max-width: 103px;
+  }
+  .mk button.mk-logo {
+    font-size: clamp(18px, 5.4vw, 23px);
+  }
+}
+.mk .mk-stream {
+  line-height: 1.62;
+  min-height: 3.25em;
+  overflow-wrap: anywhere;
+}
+.mk .mk-stream span {
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  background: var(--mk-glow);
+  vertical-align: -0.12em;
+  margin-left: 4px;
+  border-radius: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mk .mk-stream span {
+    animation: mk-cursor 1s steps(2, end) infinite;
+  }
+  @keyframes mk-cursor {
+    50% {
+      opacity: 0.22;
+    }
+  }
+}
+
+.mk .mk-google {
+  min-height: 40px;
+  min-width: 0;
+  max-width: 100%;
+  color-scheme: light;
+}
+.mk .mk-guide {
+  background: #231a14;
+  border: 1px solid var(--mk-border);
+  border-radius: 16px;
+  padding: 13px 16px;
+  min-width: 0;
+}
+.mk .mk-guide summary {
+  color: #ffb784;
+  cursor: pointer;
+  font-weight: 700;
+}
+.mk .mk-guide[open] summary {
+  margin-bottom: 12px;
+}
+.mk .mk-guide ol {
+  padding-left: 22px;
+  list-style: decimal;
+}
+.mk .mk-guide li + li {
+  margin-top: 7px;
+}
+.mk .mk-guide li::marker {
+  color: var(--mk-glow);
+  font-weight: bold;
+}
+.mk .mk-address {
+  min-inline-size: 0;
+  padding: 0;
+  border: none;
+}
+.mk .mk-address legend {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin: 8px 0;
+}
+.mk .mk-address input,
+.mk .mk-admin :is(select, input),
+.mk .mk-admin label {
+  min-width: 0;
+  width: 100%;
+}
+.mk .mk-admin .mk-fields label {
+  min-width: min(185px, 100%);
+}
+.mk .mk-admin button[aria-pressed="true"] {
+  border-color: var(--mk-glow);
+  color: #ffb784;
+}
+.mk .mk-delivery span {
+  color: var(--mk-faint);
+}
+.mk .mk-admin .mk-guide .mk-row span {
+  overflow-wrap: anywhere;
+}

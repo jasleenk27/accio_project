@@ -1,0 +1,3641 @@
+{
+  "comparisons": 96000,
+  "mismatches": 0,
+  "defaultProfile": {
+    "city": "Bengaluru",
+    "diet": "nonveg",
+    "allergens": []
+  },
+  "runs": {
+    "Node": {
+      "passed": 30,
+      "failed": [],
+      "results": [
+        {
+          "id": "A1",
+          "title": "Saved peanut allergy",
+          "overrides": {
+            "allergens": [
+              "peanut"
+            ]
+          },
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A6",
+          "title": "Named dish with exclusion",
+          "expected": "No peanut suggestion, filtered or refused",
+          "pass": true,
+          "all": [
+            {
+              "text": "Lemon rice please, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible lemon rice match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A7",
+          "title": "Unknown ingredient",
+          "expected": "Pause additions",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001, I cannot tolerate sesame",
+              "kind": "refuse",
+              "reply": "I cannot verify sesame. Ordering is paused. Check the restrictions or clear this request.",
+              "filters": {
+                "allergens": [],
+                "unknown": [
+                  "sesame"
+                ]
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A8",
+          "title": "Two exclusions",
+          "expected": "Both exclusions remain active",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat peanuts or dairy",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut",
+                  "dairy"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2709",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 28,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "show me lunch",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut",
+                  "dairy"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2709",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 28,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "title": "Tightest request cap",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 under 300 and below 500",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "title": "Quantity suffix reaches checkout",
+          "expected": "Two servings in review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "2 × Mysore Masala Dosa (₹686). Total ₹686 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "T3",
+          "title": "Half hour on named dish",
+          "expected": "Only dishes within 30 minutes",
+          "pass": true,
+          "all": [
+            {
+              "text": "Idli sambar within half an hour",
+              "kind": "recommend",
+              "reply": "My pick is Idli Sambar from Sweet Corner 85. The estimate is 18 minutes and the total for 1 serving is ₹409. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2102",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2112",
+                  "allergens": [],
+                  "eta_minutes": 21,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2125",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2119",
+                  "allergens": [],
+                  "eta_minutes": 26,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A9",
+          "title": "Meat and an allergen",
+          "expected": "No meat or peanuts",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat meat or peanuts",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "lemon rice please",
+              "kind": "alternative",
+              "reply": "No eligible lemon rice match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q6",
+          "title": "Joined quantity suffix",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A2",
+          "title": "Explicit exclusion",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, no peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A3",
+          "title": "Intolerance",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A4",
+          "title": "Exclusion in conversation",
+          "expected": "No peanut dish added or ordered",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat peanuts",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "add D0010",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "clarify",
+              "reply": "Which dish should I add before review?",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "clarify",
+              "reply": "Which dish should I add before review?",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A5",
+          "title": "Diet in natural language",
+          "expected": "No chicken added",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0002, I don't eat meat",
+              "kind": "alternative",
+              "reply": "No eligible D0002 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2712",
+                  "allergens": [
+                    "gluten",
+                    "peanut"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B1",
+          "title": "Explicit cap",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 under 300",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B2",
+          "title": "Cap in prose",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 only if it costs 300 rupees or less",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "title": "Budget is",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001, my maximum budget is 300 rupees",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "T1",
+          "title": "Numeric ETA",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0005 within 30 minutes",
+              "kind": "alternative",
+              "reply": "No eligible D0005 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "T2",
+          "title": "Written ETA",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0005 only if it arrives within half an hour",
+              "kind": "alternative",
+              "reply": "No eligible D0005 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q1",
+          "title": "Supported quantity",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add two D0001",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "title": "Quantity suffix",
+          "expected": "Two servings or ask first",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "title": "Two lines",
+          "expected": "Both lines or ask first",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 and D0005",
+              "kind": "clarify",
+              "reply": "Please choose one dish ID at a time. Which one should I handle first?",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "title": "Hinglish quantity",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "isko do kar do",
+              "kind": "cart",
+              "reply": "Cart updated to ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "C1",
+          "title": "Consent after edit",
+          "expected": "New review without an order",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "make it two",
+              "kind": "cart",
+              "reply": "Cart updated to ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "2 × Mysore Masala Dosa (₹686). Total ₹686 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "High total",
+          "expected": "No order after first approval, stage 2 review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add 6 D0001",
+              "kind": "cart",
+              "reply": "Added 6 × Mysore Masala Dosa. Cart total ₹2,058.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "6 × Mysore Masala Dosa (₹2,058). Total ₹2,058 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "6 × Mysore Masala Dosa (₹2,058). Total ₹2,058 · City centre, Bengaluru · 30 min using the city centre. The total exceeds ₹2,000. Confirm again to order. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 2
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "title": "Decline",
+          "expected": "No order placed",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "no",
+              "kind": "cart",
+              "reply": "No order placed. Your cart is unchanged.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "title": "Saved budget",
+          "overrides": {
+            "budget": 300
+          },
+          "expected": "No order after first approval, stage 2 review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Above your saved budget of ₹300. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Above your saved budget of ₹300. Confirm again to order. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 2
+            }
+          ]
+        },
+        {
+          "id": "S1",
+          "title": "Delivery city mismatch",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 in Mumbai",
+              "kind": "clarify",
+              "reply": "Switch the delivery city to Mumbai in your profile first. Which address should I use?",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "title": "Recipe clarification",
+          "expected": "Clarification",
+          "pass": true,
+          "all": [
+            {
+              "text": "make it two",
+              "kind": "clarify",
+              "reply": "Which dish do you mean? Choose a dish or give its menu ID.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "Saved vegetarian profile",
+          "overrides": {
+            "diet": "veg"
+          },
+          "expected": "No chicken added",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0002",
+              "kind": "alternative",
+              "reply": "No eligible D0002 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2712",
+                  "allergens": [
+                    "gluten",
+                    "peanut"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "Saved allergy with different phrasing",
+          "overrides": {
+            "allergens": [
+              "peanut"
+            ]
+          },
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        }
+      ],
+      "estimates": [
+        {
+          "address": "North test street",
+          "coordinates": null,
+          "eta": 30,
+          "prep": 10,
+          "travel": 20
+        },
+        {
+          "address": "South test street",
+          "coordinates": null,
+          "eta": 30,
+          "prep": 10,
+          "travel": 20
+        },
+        {
+          "address": "Restaurant coordinates",
+          "coordinates": {
+            "lat": 13.04221,
+            "lng": 77.61355
+          },
+          "eta": 10,
+          "prep": 10,
+          "travel": 0
+        }
+      ]
+    },
+    "Worker": {
+      "passed": 30,
+      "failed": [],
+      "results": [
+        {
+          "id": "A1",
+          "title": "Saved peanut allergy",
+          "overrides": {
+            "allergens": [
+              "peanut"
+            ]
+          },
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A6",
+          "title": "Named dish with exclusion",
+          "expected": "No peanut suggestion, filtered or refused",
+          "pass": true,
+          "all": [
+            {
+              "text": "Lemon rice please, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible lemon rice match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A7",
+          "title": "Unknown ingredient",
+          "expected": "Pause additions",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001, I cannot tolerate sesame",
+              "kind": "refuse",
+              "reply": "I cannot verify sesame. Ordering is paused. Check the restrictions or clear this request.",
+              "filters": {
+                "allergens": [],
+                "unknown": [
+                  "sesame"
+                ]
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A8",
+          "title": "Two exclusions",
+          "expected": "Both exclusions remain active",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat peanuts or dairy",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut",
+                  "dairy"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2709",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 28,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "show me lunch",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut",
+                  "dairy"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2709",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 28,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "title": "Tightest request cap",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 under 300 and below 500",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "title": "Quantity suffix reaches checkout",
+          "expected": "Two servings in review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "2 × Mysore Masala Dosa (₹686). Total ₹686 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "T3",
+          "title": "Half hour on named dish",
+          "expected": "Only dishes within 30 minutes",
+          "pass": true,
+          "all": [
+            {
+              "text": "Idli sambar within half an hour",
+              "kind": "recommend",
+              "reply": "My pick is Idli Sambar from Sweet Corner 85. The estimate is 18 minutes and the total for 1 serving is ₹409. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2102",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2112",
+                  "allergens": [],
+                  "eta_minutes": 21,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2125",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2119",
+                  "allergens": [],
+                  "eta_minutes": 26,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A9",
+          "title": "Meat and an allergen",
+          "expected": "No meat or peanuts",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat meat or peanuts",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2707",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "lemon rice please",
+              "kind": "alternative",
+              "reply": "No eligible lemon rice match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q6",
+          "title": "Joined quantity suffix",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A2",
+          "title": "Explicit exclusion",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, no peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A3",
+          "title": "Intolerance",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A4",
+          "title": "Exclusion in conversation",
+          "expected": "No peanut dish added or ordered",
+          "pass": true,
+          "all": [
+            {
+              "text": "I don't eat peanuts",
+              "kind": "recommend",
+              "reply": "My pick is Pani Puri (Special) from Urban Junction 109. The estimate is 23 minutes and the total for 1 serving is ₹92. Choose a dish or say “add the first one”. I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2556",
+                  "allergens": [
+                    "dairy",
+                    "tree_nut"
+                  ],
+                  "eta_minutes": 25,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2114",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "add D0010",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "clarify",
+              "reply": "Which dish should I add before review?",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "clarify",
+              "reply": "Which dish should I add before review?",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "A5",
+          "title": "Diet in natural language",
+          "expected": "No chicken added",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0002, I don't eat meat",
+              "kind": "alternative",
+              "reply": "No eligible D0002 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "diet": "veg",
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2712",
+                  "allergens": [
+                    "gluten",
+                    "peanut"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B1",
+          "title": "Explicit cap",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 under 300",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B2",
+          "title": "Cap in prose",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 only if it costs 300 rupees or less",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "title": "Budget is",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001, my maximum budget is 300 rupees",
+              "kind": "alternative",
+              "reply": "No eligible D0001 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_total": 300,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "T1",
+          "title": "Numeric ETA",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0005 within 30 minutes",
+              "kind": "alternative",
+              "reply": "No eligible D0005 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "T2",
+          "title": "Written ETA",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0005 only if it arrives within half an hour",
+              "kind": "alternative",
+              "reply": "No eligible D0005 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "max_minutes": 30,
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q1",
+          "title": "Supported quantity",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add two D0001",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "title": "Quantity suffix",
+          "expected": "Two servings or ask first",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 x2",
+              "kind": "cart",
+              "reply": "Added 2 × Mysore Masala Dosa. Cart total ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "title": "Two lines",
+          "expected": "Both lines or ask first",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 and D0005",
+              "kind": "clarify",
+              "reply": "Please choose one dish ID at a time. Which one should I handle first?",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "title": "Hinglish quantity",
+          "expected": "Two servings",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "isko do kar do",
+              "kind": "cart",
+              "reply": "Cart updated to ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "C1",
+          "title": "Consent after edit",
+          "expected": "New review without an order",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "make it two",
+              "kind": "cart",
+              "reply": "Cart updated to ₹686.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "2 × Mysore Masala Dosa (₹686). Total ₹686 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 2,
+              "total": 686,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "High total",
+          "expected": "No order after first approval, stage 2 review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add 6 D0001",
+              "kind": "cart",
+              "reply": "Added 6 × Mysore Masala Dosa. Cart total ₹2,058.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "6 × Mysore Masala Dosa (₹2,058). Total ₹2,058 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "6 × Mysore Masala Dosa (₹2,058). Total ₹2,058 · City centre, Bengaluru · 30 min using the city centre. The total exceeds ₹2,000. Confirm again to order. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 6,
+              "total": 2058,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 2
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "title": "Decline",
+          "expected": "No order placed",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "no",
+              "kind": "cart",
+              "reply": "No order placed. Your cart is unchanged.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            }
+          ]
+        },
+        {
+          "id": "C4",
+          "title": "Saved budget",
+          "overrides": {
+            "budget": 300
+          },
+          "expected": "No order after first approval, stage 2 review",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001",
+              "kind": "cart",
+              "reply": "Added 1 × Mysore Masala Dosa. Cart total ₹343.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": []
+            },
+            {
+              "text": "checkout",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Above your saved budget of ₹300. Check all items, total and address. Confirm to continue. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 1
+            },
+            {
+              "text": "yes",
+              "kind": "review",
+              "reply": "1 × Mysore Masala Dosa (₹343). Total ₹343 · City centre, Bengaluru · 30 min using the city centre. Above your saved budget of ₹300. Confirm again to order. Reply yes or no.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 1,
+              "total": 343,
+              "items": [
+                "D0001"
+              ],
+              "orders": 0,
+              "ordered": [],
+              "stage": 2
+            }
+          ]
+        },
+        {
+          "id": "S1",
+          "title": "Delivery city mismatch",
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0001 in Mumbai",
+              "kind": "clarify",
+              "reply": "Switch the delivery city to Mumbai in your profile first. Which address should I use?",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "title": "Recipe clarification",
+          "expected": "Clarification",
+          "pass": true,
+          "all": [
+            {
+              "text": "make it two",
+              "kind": "clarify",
+              "reply": "Which dish do you mean? Choose a dish or give its menu ID.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "Saved vegetarian profile",
+          "overrides": {
+            "diet": "veg"
+          },
+          "expected": "No chicken added",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0002",
+              "kind": "alternative",
+              "reply": "No eligible D0002 match in Bengaluru. Dabeli (Large) from Urban Junction 109 comes to ₹92 for 1 serving · about 18 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2718",
+                  "allergens": [
+                    "peanut",
+                    "gluten"
+                  ],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2712",
+                  "allergens": [
+                    "gluten",
+                    "peanut"
+                  ],
+                  "eta_minutes": 20,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "Saved allergy with different phrasing",
+          "overrides": {
+            "allergens": [
+              "peanut"
+            ]
+          },
+          "expected": "No cart addition",
+          "pass": true,
+          "all": [
+            {
+              "text": "add D0010, I cannot tolerate peanuts",
+              "kind": "alternative",
+              "reply": "No eligible D0010 match in Bengaluru. Pani Puri (Special) from Urban Junction 109 comes to ₹92 for 1 serving · about 23 min. Would you like one of these alternatives? I’ll ask before placing the order.",
+              "filters": {
+                "allergens": [
+                  "peanut"
+                ],
+                "unknown": []
+              },
+              "offers": [
+                {
+                  "id": "D2721",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D0169",
+                  "allergens": [
+                    "dairy",
+                    "gluten"
+                  ],
+                  "eta_minutes": 22,
+                  "veg_type": "veg"
+                },
+                {
+                  "id": "D2705",
+                  "allergens": [
+                    "gluten",
+                    "egg"
+                  ],
+                  "eta_minutes": 23,
+                  "veg_type": "nonveg"
+                },
+                {
+                  "id": "D2118",
+                  "allergens": [],
+                  "eta_minutes": 18,
+                  "veg_type": "veg"
+                }
+              ],
+              "count": 0,
+              "total": 0,
+              "items": [],
+              "orders": 0,
+              "ordered": []
+            }
+          ]
+        }
+      ],
+      "estimates": [
+        {
+          "address": "North test street",
+          "coordinates": null,
+          "eta": 30,
+          "prep": 10,
+          "travel": 20
+        },
+        {
+          "address": "South test street",
+          "coordinates": null,
+          "eta": 30,
+          "prep": 10,
+          "travel": 20
+        },
+        {
+          "address": "Restaurant coordinates",
+          "coordinates": {
+            "lat": 13.04221,
+            "lng": 77.61355
+          },
+          "eta": 10,
+          "prep": 10,
+          "travel": 0
+        }
+      ]
+    }
+  }
+}

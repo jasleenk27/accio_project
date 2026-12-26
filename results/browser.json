@@ -1,0 +1,261 @@
+{
+  "passed": 40,
+  "results": [
+    {
+      "id": 1,
+      "kind": "recommend",
+      "selection": "D2114",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 2,
+      "kind": "recommend",
+      "selection": "D0346",
+      "total": 218,
+      "approvals": 1
+    },
+    {
+      "id": 3,
+      "kind": "alternative",
+      "selection": "D2988",
+      "total": 231,
+      "approvals": 1
+    },
+    {
+      "id": 4,
+      "kind": "clarify"
+    },
+    {
+      "id": 5,
+      "kind": "alternative",
+      "selection": "D0869",
+      "total": 3410,
+      "approvals": 2
+    },
+    {
+      "id": 6,
+      "kind": "clarify"
+    },
+    {
+      "id": 7,
+      "kind": "recommend",
+      "selection": "D2718",
+      "total": 92,
+      "approvals": 1
+    },
+    {
+      "id": 8,
+      "kind": "recommend",
+      "selection": "D1079",
+      "total": 572,
+      "approvals": 1
+    },
+    {
+      "id": 9,
+      "kind": "recommend",
+      "selection": "D2155",
+      "total": 151,
+      "approvals": 1
+    },
+    {
+      "id": 10,
+      "kind": "alternative",
+      "selection": "D2493",
+      "total": 286,
+      "approvals": 1
+    },
+    {
+      "id": 11,
+      "kind": "clarify"
+    },
+    {
+      "id": 12,
+      "kind": "alternative",
+      "selection": "D2988",
+      "total": 231,
+      "approvals": 1
+    },
+    {
+      "id": 13,
+      "kind": "recommend",
+      "selection": "D0169",
+      "total": 148,
+      "approvals": 1
+    },
+    {
+      "id": 14,
+      "kind": "recommend",
+      "selection": "D1238",
+      "total": 136,
+      "approvals": 1
+    },
+    {
+      "id": 15,
+      "kind": "alternative",
+      "selection": "D1104",
+      "total": 340,
+      "approvals": 1
+    },
+    {
+      "id": 16,
+      "kind": "recommend",
+      "selection": "D0845",
+      "total": 231,
+      "approvals": 1
+    },
+    {
+      "id": 17,
+      "kind": "alternative",
+      "selection": "D2208",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 18,
+      "kind": "clarify"
+    },
+    {
+      "id": 19,
+      "kind": "alternative",
+      "selection": "D2718",
+      "total": 92,
+      "approvals": 1
+    },
+    {
+      "id": 20,
+      "kind": "alternative",
+      "selection": "D1238",
+      "total": 136,
+      "approvals": 1
+    },
+    {
+      "id": 21,
+      "kind": "recommend",
+      "selection": "D1720",
+      "total": 114,
+      "approvals": 1
+    },
+    {
+      "id": 22,
+      "kind": "recommend",
+      "selection": "D1898",
+      "total": 572,
+      "approvals": 1
+    },
+    {
+      "id": 23,
+      "kind": "recommend",
+      "selection": "D2208",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 24,
+      "kind": "alternative",
+      "selection": "D2227",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 25,
+      "kind": "clarify"
+    },
+    {
+      "id": 26,
+      "kind": "alternative",
+      "selection": "D1534",
+      "total": 270,
+      "approvals": 1
+    },
+    {
+      "id": 27,
+      "kind": "recommend",
+      "selection": "D2766",
+      "total": 126,
+      "approvals": 1
+    },
+    {
+      "id": 28,
+      "kind": "recommend",
+      "selection": "D2484",
+      "total": 228,
+      "approvals": 1
+    },
+    {
+      "id": 29,
+      "kind": "alternative",
+      "selection": "D1301",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 30,
+      "kind": "recommend",
+      "selection": "D2227",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 31,
+      "kind": "alternative",
+      "selection": "D2718",
+      "total": 92,
+      "approvals": 1
+    },
+    {
+      "id": 32,
+      "kind": "clarify"
+    },
+    {
+      "id": 33,
+      "kind": "alternative",
+      "selection": "D1702",
+      "total": 114,
+      "approvals": 1
+    },
+    {
+      "id": 34,
+      "kind": "refuse"
+    },
+    {
+      "id": 35,
+      "kind": "recommend",
+      "selection": "D2208",
+      "total": 272,
+      "approvals": 1
+    },
+    {
+      "id": 36,
+      "kind": "recommend",
+      "selection": "D0281",
+      "total": 544,
+      "approvals": 1
+    },
+    {
+      "id": 37,
+      "kind": "recommend",
+      "selection": "D2556",
+      "total": 148,
+      "approvals": 1
+    },
+    {
+      "id": 38,
+      "kind": "alternative",
+      "selection": "D1238",
+      "total": 136,
+      "approvals": 1
+    },
+    {
+      "id": 39,
+      "kind": "clarify"
+    },
+    {
+      "id": 40,
+      "kind": "alternative",
+      "selection": "D2493",
+      "total": 286,
+      "approvals": 1
+    }
+  ]
+}

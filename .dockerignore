@@ -1,0 +1,13 @@
+*
+!server/
+!data/
+!src/
+!public/
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+
+!drizzle/
+!scripts/owner.mjs
